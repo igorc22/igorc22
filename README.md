@@ -48,25 +48,17 @@ Lista completa no [LinkedIn](https://www.linkedin.com/in/igor-camara16/details/c
 
 ## Projeto em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3">Pipeline de Inteligência Financeira B3</a></h3>
-      <p>Sistema multi-agente que analisa ações da B3: um Supervisor com LangGraph coordena a coleta de dados de mercado, a leitura de notícias e, quando os números mostram uma anomalia, um subgrafo de pesquisa que investiga a causa em paralelo. No fim, um Consolidador entrega o relatório.</p>
-      <ul>
-        <li>Guards determinísticos antes do LLM e execução em paralelo com <code>Send</code></li>
-        <li>Retry em camadas: cada agente resolve a falha localmente antes de escalar</li>
-        <li>Evals com LLM-juiz (deepeval) e tracing no LangSmith</li>
-        <li>Proteção contra prompt injection no conteúdo vindo da web</li>
-        <li>Dashboard em Streamlit, empacotado em Docker</li>
-      </ul>
-      <p><sub>Python · LangGraph · Gemini · Docker · pytest</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3"><img src="https://raw.githubusercontent.com/igorc22/pipeline-inteligencia-financeira-b3/main/docs/img/analise-ao-vivo.gif" alt="Dashboard analisando a VALE3, com o caminho da análise desenhado enquanto os agentes rodam" width="100%"></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3"><img src="assets/projeto.svg" alt="Arquitetura do Pipeline de Inteligência Financeira B3: um Supervisor com guards em código e LLM coordena os agentes YFinance, Analyzer e Investigator, os dois últimos em paralelo, e no FINISH o Consolidador gera o relatório." width="100%"></a>
+</p>
+
+Quando os números de uma ação mostram uma anomalia (queda forte no lucro, prejuízo, Piotroski fraco), o Investigator roda em paralelo com o Analyzer e pesquisa a causa: evento pontual, deterioração estrutural ou ciclo. O dashboard desenha o caminho da análise enquanto os agentes trabalham:
+
+<p align="center">
+  <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3"><img src="https://raw.githubusercontent.com/igorc22/pipeline-inteligencia-financeira-b3/main/docs/img/analise-ao-vivo.gif" alt="Dashboard analisando a VALE3, com o caminho da análise desenhado enquanto os agentes rodam" width="85%"></a>
+  <br>
+  <sub>Python · LangGraph · Gemini · Streamlit · Docker · pytest · <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3">ver o código</a></sub>
+</p>
 
 ## Escritos
 
