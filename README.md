@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Igor Camara, AI Engineer. Trajetória de integração SAP a agentes de IA, de 2022 até hoje no PagBank." width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg"><img src="assets/banner-claro.svg" alt="Igor Camara, AI Engineer. Trajetória de integração SAP a agentes de IA, de 2022 até hoje no PagBank." width="100%"></picture>
 </p>
 
 Engenheiro de IA no **PagBank**. Construo agentes, sistemas RAG e avaliação de LLMs em produção, do desenho da arquitetura ao deploy. Venho da engenharia de dados, então entendo tanto o comportamento do modelo quanto o pipeline que o alimenta, o que me permite construir soluções que sustentam operação crítica.
@@ -7,7 +7,7 @@ Engenheiro de IA no **PagBank**. Construo agentes, sistemas RAG e avaliação de
 Formado em Engenharia de Produção, cursando pós-graduação em Ciência de Dados na UTFPR.
 
 <p align="center">
-  <img src="assets/resultados.svg" alt="Impacto na CashMe: 25% das propostas aprovadas sem análise humana, curso de 10 horas de Claude Code para o time de desenvolvimento, participação no projeto de ML do primeiro R$ 1 bilhão em originação." width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/resultados.svg"><img src="assets/resultados-claro.svg" alt="Impacto na CashMe: 25% das propostas aprovadas sem análise humana, curso de 10 horas de Claude Code para o time de desenvolvimento, participação no projeto de ML do primeiro R$ 1 bilhão em originação." width="100%"></picture>
 </p>
 
 ## Certificações
@@ -49,7 +49,7 @@ Lista completa no [LinkedIn](https://www.linkedin.com/in/igor-camara16/details/c
 ## Projeto em destaque
 
 <p align="center">
-  <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3"><img src="assets/projeto.svg" alt="Arquitetura do Pipeline de Inteligência Financeira B3: um Supervisor com guards em código e LLM coordena os agentes YFinance, Analyzer e Investigator, os dois últimos em paralelo, e no FINISH o Consolidador gera o relatório." width="100%"></a>
+  <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto.svg"><img src="assets/projeto-claro.svg" alt="Arquitetura do Pipeline de Inteligência Financeira B3: um Supervisor com guards em código e LLM coordena os agentes YFinance, Analyzer e Investigator, os dois últimos em paralelo, e no FINISH o Consolidador gera o relatório." width="100%"></picture></a>
 </p>
 
 Quando os números de uma ação mostram uma anomalia (queda forte no lucro, prejuízo, Piotroski fraco), o Investigator roda em paralelo com o Analyzer e pesquisa a causa: evento pontual, deterioração estrutural ou ciclo. O dashboard desenha o caminho da análise enquanto os agentes trabalham:
