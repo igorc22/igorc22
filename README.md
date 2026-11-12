@@ -22,8 +22,8 @@ Formado em Engenharia de Produção, cursando pós-graduação em Ciência de Da
   <a href="https://www.credly.com/badges/3c767004-5863-4907-9162-b15e9a52133e"><img src="assets/badges/gcp-ace.png" width="88" alt="Google Cloud Associate Cloud Engineer" title="Google Cloud Associate Cloud Engineer"></a>
   <a href="https://achieve.snowflake.com/942a38f3-0a5b-4c8d-89bc-016af94650bd"><img src="assets/badges/snowpro-core.png" width="88" alt="SnowPro Core Certification" title="SnowPro Core Certification"></a>
   <a href="https://achieve.snowflake.com/bf7ea47e-4dad-48e0-b758-284fa0d7b08c"><img src="assets/badges/snowpro-associate.png" width="88" alt="SnowPro Associate: Platform Certification" title="SnowPro Associate: Platform Certification"></a>
-  <a href="https://www.linkedin.com/in/igor-camara16/details/certifications/"><img src="assets/badges/pl-300.svg" width="88" alt="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300)"></a>
-  <a href="https://www.linkedin.com/in/igor-camara16/details/certifications/"><img src="assets/badges/gh-foundations.png" width="88" alt="GitHub Foundations (GH-900)" title="GitHub Foundations (GH-900)"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/igorcamara-7130/a7847589c2eeda56"><img src="assets/badges/pl-300.svg" width="88" alt="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300)"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/igorcamara-7130/1d69e2e12dbdb071"><img src="assets/badges/gh-foundations.png" width="88" alt="GitHub Foundations (GH-900)" title="GitHub Foundations (GH-900)"></a>
 </p>
 
 <p align="center">
