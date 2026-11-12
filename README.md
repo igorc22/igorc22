@@ -1,0 +1,90 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Igor Camara, AI Engineer. Trajetória de integração SAP a agentes de IA, de 2022 até hoje no PagBank." width="100%">
+</p>
+
+Engenheiro de IA no **PagBank**. Construo agentes, sistemas RAG e avaliação de LLMs em produção, do desenho da arquitetura ao deploy. Venho da engenharia de dados, então entendo tanto o comportamento do modelo quanto o pipeline que o alimenta, o que me permite construir soluções que sustentam operação crítica.
+
+Formado em Engenharia de Produção, cursando pós-graduação em Ciência de Dados na UTFPR.
+
+<p align="center">
+  <img src="assets/resultados.svg" alt="Resultados em produção na CashMe: 25% das propostas aprovadas sem análise humana, 24 horas a menos de lead time no Jurídico e Compliance, participação no projeto de ML do primeiro R$ 1 bilhão em originação." width="100%">
+</p>
+
+## Certificações
+
+<p align="center">
+  <a href="https://www.credly.com/badges/6f10c4a6-31d0-4df8-8003-dc04c22215d4"><img src="assets/badges/aws-mla.png" width="88" alt="AWS Certified Machine Learning Engineer, Associate" title="AWS Certified Machine Learning Engineer, Associate"></a>
+  <a href="https://www.credly.com/badges/b6e043b8-7931-4052-9664-9fd2c2315119"><img src="assets/badges/aws-aibs.png" width="88" alt="AWS Certified AI Business Strategist" title="AWS Certified AI Business Strategist"></a>
+  <a href="https://www.credly.com/badges/e012ec34-24b2-4b25-8e8f-a5f8ac5db444"><img src="assets/badges/aws-aip.png" width="88" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner"></a>
+  <a href="https://www.credly.com/badges/b3fe105b-4c83-4268-8dae-97453af68c7a"><img src="assets/badges/aws-ccp.png" width="88" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner"></a>
+  <a href="https://www.credly.com/badges/e32946ce-f956-4127-986b-c5455857e335"><img src="assets/badges/claude-architect.png" width="88" alt="Claude Certified Architect, Foundations" title="Claude Certified Architect, Foundations"></a>
+  <br>
+  <a href="https://www.credly.com/badges/3c767004-5863-4907-9162-b15e9a52133e"><img src="assets/badges/gcp-ace.png" width="88" alt="Google Cloud Associate Cloud Engineer" title="Google Cloud Associate Cloud Engineer"></a>
+  <a href="https://achieve.snowflake.com/942a38f3-0a5b-4c8d-89bc-016af94650bd"><img src="assets/badges/snowpro-core.png" width="88" alt="SnowPro Core Certification" title="SnowPro Core Certification"></a>
+  <a href="https://achieve.snowflake.com/bf7ea47e-4dad-48e0-b758-284fa0d7b08c"><img src="assets/badges/snowpro-associate.png" width="88" alt="SnowPro Associate: Platform Certification" title="SnowPro Associate: Platform Certification"></a>
+  <a href="https://www.linkedin.com/in/igor-camara16/details/certifications/"><img src="assets/badges/pl-300.svg" width="88" alt="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300)"></a>
+  <a href="https://www.linkedin.com/in/igor-camara16/details/certifications/"><img src="assets/badges/gh-foundations.png" width="88" alt="GitHub Foundations (GH-900)" title="GitHub Foundations (GH-900)"></a>
+</p>
+
+<p align="center">
+  <sub>Microcredenciais práticas da AWS: um ambiente provisionado com um problema real para resolver, em vez de prova teórica.</sub>
+  <br>
+  <a href="https://www.credly.com/badges/dfed7bfe-8432-4bbc-b1bc-5c2e36495932"><img src="assets/badges/aws-agentic.png" width="72" alt="AWS Agentic AI Demonstrated" title="AWS Agentic AI Demonstrated"></a>
+  <a href="https://www.credly.com/badges/e5b5c608-64a3-4e5f-801e-13acbb0d704e"><img src="assets/badges/aws-mlops.png" width="72" alt="AWS MLOps Demonstrated" title="AWS MLOps Demonstrated"></a>
+</p>
+
+<details>
+<summary>Cursos e skill badges</summary>
+<br>
+
+- **Anthropic:** Claude Partner Badge (Claude Code), Building with the Claude API, Claude Code in Action, Introduction to Model Context Protocol, Introduction to Agent Skills
+- **Google:** Gen AI Agents: Transform Your Organization, Gen AI Apps: Transform Your Work, Gen AI: Navigate the Landscape, Gen AI: Unlock Foundational Concepts, Gen AI: Beyond the Chatbot, Google Cloud Fundamentals: Core Infrastructure
+- **Google Cloud skill badges:** Build Infrastructure with Terraform, Build a Secure Google Cloud Network, Develop Your Google Cloud Network, Implement Load Balancing on Compute Engine, Set Up an App Dev Environment
+- **Snowflake:** Hands-On Essentials: Data Warehousing e Collaboration, Marketplace & Cost Estimation
+
+Lista completa no [LinkedIn](https://www.linkedin.com/in/igor-camara16/details/certifications/) e no [Credly](https://www.credly.com/users/igor-camara.3b6c6edb).
+
+</details>
+
+## Projeto em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3">Pipeline de Inteligência Financeira B3</a></h3>
+      <p>Sistema multi-agente que analisa ações da B3: um Supervisor com LangGraph coordena a coleta de dados de mercado, a leitura de notícias e, quando os números mostram uma anomalia, um subgrafo de pesquisa que investiga a causa em paralelo. No fim, um Consolidador entrega o relatório.</p>
+      <ul>
+        <li>Guards determinísticos antes do LLM e execução em paralelo com <code>Send</code></li>
+        <li>Retry em camadas: cada agente resolve a falha localmente antes de escalar</li>
+        <li>Evals com LLM-juiz (deepeval) e tracing no LangSmith</li>
+        <li>Proteção contra prompt injection no conteúdo vindo da web</li>
+        <li>Dashboard em Streamlit, empacotado em Docker</li>
+      </ul>
+      <p><sub>Python · LangGraph · Gemini · Docker · pytest</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3"><img src="https://raw.githubusercontent.com/igorc22/pipeline-inteligencia-financeira-b3/main/docs/img/analise-ao-vivo.gif" alt="Dashboard analisando a VALE3, com o caminho da análise desenhado enquanto os agentes rodam" width="100%"></a>
+    </td>
+  </tr>
+</table>
+
+## Stack
+
+<table>
+  <tr>
+    <th>IA e LLMs</th>
+    <th>Dados</th>
+    <th>Cloud e DevOps</th>
+    <th>Análise</th>
+  </tr>
+  <tr>
+    <td valign="top">Agentic AI · RAG · MCP<br>LangGraph · LangChain · Agno<br>Prompt e Context Engineering<br>AI Evals<br>FAISS · Chroma · Reranking</td>
+    <td valign="top">Python · SQL<br>Snowflake<br>Airflow · dbt<br>Data Lake · ETL</td>
+    <td valign="top">AWS: Lambda, ECS, S3,<br>Bedrock, SageMaker,<br>Textract, Comprehend<br>GCP · Docker · FastAPI<br>GitHub Actions · CI/CD</td>
+    <td valign="top">Machine Learning<br>Power BI<br>Modelagem de dados</td>
+  </tr>
+</table>
+
+## Contato
+
+<a href="https://www.linkedin.com/in/igor-camara16/"><img src="https://img.shields.io/badge/LinkedIn-igor--camara16-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
