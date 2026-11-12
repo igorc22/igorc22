@@ -68,6 +68,14 @@ Lista completa no [LinkedIn](https://www.linkedin.com/in/igor-camara16/details/c
   </tr>
 </table>
 
+## Escritos
+
+Notas curtas no LinkedIn sobre o que aparece quando um sistema com LLM sai da demo e vai para produção.
+
+- **[Arquitetura hub and spoke para agentes](https://www.linkedin.com/posts/igor-camara16_ia-agenticai-langgraph-share-7488669209711894528-Btz9/)**: por que um orquestrador central, com sub-agentes que nunca conversam entre si, deixa o sistema rastreável e fácil de testar.
+- **[O desenho do prompt que quebra o cache](https://www.linkedin.com/posts/igor-camara16_promptengineering-llm-aiengineering-share-7498551777957515264-D5-t/)**: misturar o que muda com o que não muda elimina o prefixo estável, e quando vale marcar o breakpoint à mão.
+- **[O TTL é o prazo de validade da economia](https://www.linkedin.com/posts/igor-camara16_promptengineering-llm-aiengineering-share-7498556245923266560-td50/)**: o cache funciona no teste e some em produção, porque o intervalo real entre chamadas estoura o TTL.
+
 ## Stack
 
 <table>
