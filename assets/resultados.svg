@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" role="img" aria-label="Resultados em produção na CashMe: 25% das propostas aprovadas sem análise humana, 24 horas a menos de lead time no Jurídico, participação no projeto de ML do primeiro R$ 1 bilhão em originação.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" role="img" aria-label="Impacto na CashMe: 25% das propostas aprovadas sem análise humana, curso de 10 horas de Claude Code para o time de desenvolvimento, participação no projeto de ML do primeiro R$ 1 bilhão em originação.">
   <rect width="1200" height="270" rx="16" fill="#0b1220"/>
-  <text x="24" y="30" fill="#8b949e" font-size="14" letter-spacing="3">RESULTADOS EM PRODUÇÃO · CASHME</text>
+  <text x="24" y="30" fill="#8b949e" font-size="14" letter-spacing="3">IMPACTO NA CASHME</text>
 
   <rect x="24" y="44" width="368" height="204" rx="10" fill="#0e182b" stroke="#22324f"/>
   <text x="48" y="102" fill="#38bdf8" font-size="50" font-weight="700">25%</text>
   <text x="48" y="136" fill="#e6edf3" font-size="18">das propostas aprovadas sem</text><text x="48" y="162" fill="#e6edf3" font-size="18">análise humana; nas demais,</text><text x="48" y="188" fill="#e6edf3" font-size="18">~50% do processo automatizado</text>
   <text x="48" y="230" fill="#8b949e" font-size="15">integração agêntica com o JusBrasil</text>
   <rect x="416" y="44" width="368" height="204" rx="10" fill="#0e182b" stroke="#22324f"/>
-  <text x="440" y="102" fill="#38bdf8" font-size="50" font-weight="700">−24 h</text>
-  <text x="440" y="136" fill="#e6edf3" font-size="18">no lead time de resposta do</text><text x="440" y="162" fill="#e6edf3" font-size="18">Jurídico e do Compliance</text>
-  <text x="440" y="230" fill="#8b949e" font-size="15">RAG com busca híbrida e reranking</text>
+  <text x="440" y="102" fill="#38bdf8" font-size="50" font-weight="700">10 h</text>
+  <text x="440" y="136" fill="#e6edf3" font-size="18">de curso de Claude Code que</text><text x="440" y="162" fill="#e6edf3" font-size="18">conduzi para o time de</text><text x="440" y="188" fill="#e6edf3" font-size="18">desenvolvimento</text>
+  <text x="440" y="230" fill="#8b949e" font-size="15">referência técnica na adoção de IA</text>
   <rect x="808" y="44" width="368" height="204" rx="10" fill="#0e182b" stroke="#22324f"/>
   <text x="832" y="102" fill="#38bdf8" font-size="50" font-weight="700">R$ 1 bi</text>
   <text x="832" y="136" fill="#e6edf3" font-size="18">em originação, pela 1ª vez na</text><text x="832" y="162" fill="#e6edf3" font-size="18">história da empresa</text>

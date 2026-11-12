@@ -7,7 +7,7 @@ Engenheiro de IA no **PagBank**. Construo agentes, sistemas RAG e avaliação de
 Formado em Engenharia de Produção, cursando pós-graduação em Ciência de Dados na UTFPR.
 
 <p align="center">
-  <img src="assets/resultados.svg" alt="Resultados em produção na CashMe: 25% das propostas aprovadas sem análise humana, 24 horas a menos de lead time no Jurídico e Compliance, participação no projeto de ML do primeiro R$ 1 bilhão em originação." width="100%">
+  <img src="assets/resultados.svg" alt="Impacto na CashMe: 25% das propostas aprovadas sem análise humana, curso de 10 horas de Claude Code para o time de desenvolvimento, participação no projeto de ML do primeiro R$ 1 bilhão em originação." width="100%">
 </p>
 
 ## Certificações
