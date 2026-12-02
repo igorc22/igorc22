@@ -46,7 +46,7 @@ Lista completa no [LinkedIn](https://www.linkedin.com/in/igor-camara16/details/c
 
 </details>
 
-## Projeto em destaque
+## Projetos em destaque
 
 <p align="center">
   <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto.svg"><img src="assets/projeto-claro.svg" alt="Arquitetura do Pipeline de Inteligência Financeira B3: um Supervisor com guards em código e LLM coordena os agentes YFinance, Analyzer e Investigator, os dois últimos em paralelo, e no FINISH o Consolidador gera o relatório." width="100%"></picture></a>
@@ -59,6 +59,11 @@ Quando os números de uma ação mostram uma anomalia (queda forte no lucro, pre
   <br>
   <sub>Python · LangGraph · Gemini · Streamlit · Docker · pytest · <a href="https://github.com/igorc22/pipeline-inteligencia-financeira-b3">ver o código</a></sub>
 </p>
+
+Duas peças saíram do pipeline para repositórios próprios, para que outros agentes usem o mesmo trabalho sem passar pelo grafo:
+
+- **[MCP Server B3 Finance](https://github.com/igorc22/mcp-server-b3-finance)**: as tools do pipeline num servidor MCP por HTTP, prontas para o Claude Desktop, o Cursor ou qualquer agente compatível. São 11 tools, de cotação e Piotroski a métricas de risco, indicadores do Banco Central e notícias, e cada resposta separa o que veio (`dados`) do que falhou (`avisos`).
+- **[LiteLLM Gateway B3](https://github.com/igorc22/litellm-gateway-b3)**: o ponto único por onde os agentes chamam os modelos. Os clientes usam aliases como `gemini-flash` e `claude-sonnet`, e o gateway cuida de chaves virtuais, cotas, cache no Redis e traces no LangSmith, com failover entre Gemini e Claude só em 429 e 5xx. O MCP e o agente do pipeline (A2A) já estão cadastrados nele.
 
 ## Escritos
 
