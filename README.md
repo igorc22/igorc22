@@ -65,6 +65,8 @@ Duas peças saíram do pipeline para repositórios próprios, para que outros ag
 - **[MCP Server B3 Finance](https://github.com/igorc22/mcp-server-b3-finance)**: as tools do pipeline num servidor MCP por HTTP, prontas para o Claude Desktop, o Cursor ou qualquer agente compatível. São 11 tools, de cotação e Piotroski a métricas de risco, indicadores do Banco Central e notícias, e cada resposta separa o que veio (`dados`) do que falhou (`avisos`).
 - **[LiteLLM Gateway B3](https://github.com/igorc22/litellm-gateway-b3)**: o ponto único por onde os agentes chamam os modelos. Os clientes usam aliases como `gemini-flash` e `claude-sonnet`, e o gateway cuida de chaves virtuais, cotas, cache no Redis e traces no LangSmith, com failover entre Gemini e Claude só em 429 e 5xx. O MCP e o agente do pipeline (A2A) já estão cadastrados nele.
 
+O agente cadastrado no gateway é o **[Pipeline B3 sobre MCP e LiteLLM](https://github.com/igorc22/pipeline-inteligencia-financeira-b3-mcp)**, um clone do grafo acima que recebe um ticker por A2A e devolve o relatório em markdown e em JSON. Os dados de mercado vêm do servidor MCP e o modelo vem do gateway, então nenhum módulo chama Brapi, Tavily ou Gemini diretamente, e cada análise aparece no painel de custo do LiteLLM.
+
 ## Escritos
 
 Notas curtas no LinkedIn sobre o que aparece quando um sistema com LLM sai da demo e vai para produção.
