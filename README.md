@@ -67,6 +67,14 @@ Duas peças saíram do pipeline para repositórios próprios, para que outros ag
 
 O agente cadastrado no gateway é o **[Pipeline B3 sobre MCP e LiteLLM](https://github.com/igorc22/pipeline-inteligencia-financeira-b3-mcp)**, um clone do grafo acima que recebe um ticker por A2A e devolve o relatório em markdown e em JSON. Os dados de mercado vêm do servidor MCP e o modelo vem do gateway, então nenhum módulo chama Brapi, Tavily ou Gemini diretamente, e cada análise aparece no painel de custo do LiteLLM.
 
+Por cima dessas peças fica o **[Diagnóstico de Carteira B3](https://github.com/igorc22/pipeline-analise-carteira-investimentos)**, para quem tem de 10 a 15 ações e não enxerga a carteira como um todo. Ele pede a análise de cada ação ao pipeline por A2A, lê cotação, setor e um ano de fechamentos pelo MCP e calcula em código o peso de cada ativo e de cada setor contra os limites que o investidor declarou, além da concentração, da volatilidade, do VaR, da correlação e do beta contra o IBOV e o CDI. O perfil, a conversa e o histórico de diagnósticos ficam em três camadas de memória (LangGraph e LangMem) no Postgres do gateway, e modelo, agente e tools saem todos pelo LiteLLM. O relatório é um diagnóstico e nunca recomenda compra ou venda, o que mantém o projeto fora das Resoluções CVM 19 e 20.
+
+<p align="center">
+  <a href="https://github.com/igorc22/pipeline-analise-carteira-investimentos"><img src="https://raw.githubusercontent.com/igorc22/pipeline-analise-carteira-investimentos/main/docs/imagens/painel-diagnostico.gif" alt="Painel da carteira com os cartões de risco, os pesos por ativo e por setor em barras e em rosca e as métricas em grupos" width="85%"></a>
+  <br>
+  <sub>Python · LangGraph · LangMem · A2A · MCP · LiteLLM · Postgres · Streamlit · LangSmith · <a href="https://github.com/igorc22/pipeline-analise-carteira-investimentos">ver o código</a></sub>
+</p>
+
 ## Escritos
 
 Notas curtas no LinkedIn sobre o que aparece quando um sistema com LLM sai da demo e vai para produção.
@@ -85,7 +93,7 @@ Notas curtas no LinkedIn sobre o que aparece quando um sistema com LLM sai da de
     <th>Análise</th>
   </tr>
   <tr>
-    <td valign="top">Agentic AI · RAG · MCP<br>LangGraph · LangChain · Agno<br>Prompt e Context Engineering<br>AI Evals<br>FAISS · Chroma · Reranking</td>
+    <td valign="top">Agentic AI · RAG · MCP · A2A<br>LangGraph · LangChain · LangMem · Agno<br>LLM Gateway (LiteLLM)<br>Prompt e Context Engineering<br>AI Evals<br>FAISS · Chroma · Reranking</td>
     <td valign="top">Python · SQL<br>Snowflake<br>Airflow · dbt<br>Data Lake · ETL</td>
     <td valign="top">AWS: Lambda, ECS, S3,<br>Bedrock, SageMaker,<br>Textract, Comprehend<br>GCP · Docker · FastAPI<br>GitHub Actions · CI/CD</td>
     <td valign="top">Machine Learning<br>Power BI<br>Modelagem de dados</td>
